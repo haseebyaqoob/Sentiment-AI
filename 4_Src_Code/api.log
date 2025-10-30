@@ -1,0 +1,344 @@
+2025-10-25 23:22:37,469 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-25 23:22:37,470 - __main__ - INFO - API started successfully
+2025-10-25 23:40:46,287 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-25 23:40:46,287 - __main__ - INFO - API shutdown
+2025-10-25 23:41:37,690 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-25 23:41:37,691 - __main__ - INFO - API started successfully
+2025-10-25 23:50:55,916 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-25 23:50:55,918 - __main__ - INFO - API shutdown
+2025-10-25 23:51:03,204 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-25 23:51:03,205 - __main__ - INFO - API started successfully
+2025-10-25 23:52:23,567 - __main__ - INFO - Created pipeline job d7afe4ac-81fe-43a0-ab64-65bbba19c29c for user 4501da79-cd03-4f9c-a61b-10b1bbea1a4d
+2025-10-25 23:52:23,591 - __main__ - INFO - Starting pipeline job d7afe4ac-81fe-43a0-ab64-65bbba19c29c
+2025-10-25 23:52:23,658 - __main__ - INFO - Job d7afe4ac-81fe-43a0-ab64-65bbba19c29c: Crawling...
+2025-10-25 23:52:24,663 - __main__ - INFO - Job d7afe4ac-81fe-43a0-ab64-65bbba19c29c: Cleaning...
+2025-10-25 23:52:24,681 - __main__ - INFO - Job d7afe4ac-81fe-43a0-ab64-65bbba19c29c: Analyzing...
+2025-10-25 23:52:24,692 - __main__ - INFO - Job d7afe4ac-81fe-43a0-ab64-65bbba19c29c: Sentiment analysis...
+2025-10-25 23:52:24,711 - __main__ - INFO - Job d7afe4ac-81fe-43a0-ab64-65bbba19c29c: Generating report...
+2025-10-25 23:52:24,765 - __main__ - INFO - Pipeline job d7afe4ac-81fe-43a0-ab64-65bbba19c29c completed successfully
+2025-10-25 23:53:50,422 - __main__ - INFO - Created pipeline job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74 for user 4501da79-cd03-4f9c-a61b-10b1bbea1a4d
+2025-10-25 23:53:50,449 - __main__ - INFO - Starting pipeline job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74
+2025-10-25 23:53:50,450 - __main__ - INFO - Job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74: Crawling...
+2025-10-25 23:53:51,465 - __main__ - INFO - Job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74: Cleaning...
+2025-10-25 23:53:51,516 - __main__ - INFO - Job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74: Analyzing...
+2025-10-25 23:53:51,562 - __main__ - INFO - Job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74: Sentiment analysis...
+2025-10-25 23:53:51,575 - __main__ - INFO - Job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74: Generating report...
+2025-10-25 23:53:51,595 - __main__ - INFO - Pipeline job 700ae8f0-c8ae-4565-96e6-ca60cc6a7b74 completed successfully
+2025-10-26 07:11:40,108 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 07:11:40,292 - __main__ - INFO - API started successfully
+2025-10-26 07:23:20,188 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 07:23:20,193 - __main__ - INFO - API shutdown
+2025-10-26 07:23:36,322 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 07:23:36,323 - __main__ - INFO - API started successfully
+2025-10-27 10:18:15,014 - api - INFO - Database tables created/verified successfully
+2025-10-27 10:18:16,284 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:18:16,284 - api - INFO - API started successfully
+2025-10-27 10:18:54,635 - api - INFO - Created pipeline job: 9a083730-dbd6-407c-9abf-dcb6e483be7a
+2025-10-27 10:18:56,181 - api - INFO - Celery task dispatched: 9a083730-dbd6-407c-9abf-dcb6e483be7a
+2025-10-27 10:20:55,970 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:20:55,973 - api - INFO - API shutdown
+2025-10-27 10:21:14,689 - api - INFO - Database tables created/verified successfully
+2025-10-27 10:21:15,962 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:21:15,964 - api - INFO - API started successfully
+2025-10-27 10:21:48,742 - api - INFO - Created pipeline job: 477e770b-6a2d-4e87-b47f-2fae6eb0ba9c
+2025-10-27 10:21:50,548 - api - INFO - Celery task dispatched: 477e770b-6a2d-4e87-b47f-2fae6eb0ba9c
+2025-10-27 10:22:45,669 - api - INFO - Created pipeline job: 502dc1a6-d6b2-4345-aa0e-372c7163e508
+2025-10-27 10:22:45,678 - api - INFO - Celery task dispatched: 502dc1a6-d6b2-4345-aa0e-372c7163e508
+2025-10-27 10:26:03,784 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:26:03,792 - api - INFO - API shutdown
+2025-10-27 10:26:10,103 - api - INFO - Database tables created/verified successfully
+2025-10-27 10:26:11,084 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:26:11,084 - api - INFO - API started successfully
+2025-10-27 10:26:15,341 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:26:15,345 - api - INFO - API shutdown
+2025-10-27 10:27:11,811 - api - INFO - Database tables created/verified successfully
+2025-10-27 10:27:13,280 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:27:13,280 - api - INFO - API started successfully
+2025-10-27 10:29:42,373 - api - INFO - Created pipeline job: 78045b2b-6a9c-4992-bbe8-c07f24559cc6
+2025-10-27 10:29:43,601 - api - INFO - Celery task dispatched: 78045b2b-6a9c-4992-bbe8-c07f24559cc6
+2025-10-27 10:47:31,760 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:47:31,760 - api - INFO - API shutdown
+2025-10-27 10:47:37,474 - api - INFO - Database tables created/verified successfully
+2025-10-27 10:47:38,548 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:47:38,548 - api - INFO - API started successfully
+2025-10-27 10:47:44,713 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:47:44,713 - api - INFO - API shutdown
+2025-10-27 10:48:00,287 - api - INFO - Database tables created/verified successfully
+2025-10-27 10:48:01,133 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:48:01,133 - api - INFO - API started successfully
+2025-10-27 10:48:37,076 - api - INFO - Created pipeline job: 4975f55e-b4ec-456f-9e9b-20c6687566f9
+2025-10-27 10:48:37,717 - api - INFO - Celery task dispatched: 4975f55e-b4ec-456f-9e9b-20c6687566f9
+2025-10-27 20:06:25,824 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:06:25,826 - api - INFO - API shutdown
+2025-10-27 20:06:35,427 - api - INFO - Database tables created/verified successfully
+2025-10-27 20:06:37,510 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:06:37,512 - api - INFO - API started successfully
+2025-10-27 20:06:38,490 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:06:38,490 - api - INFO - API shutdown
+2025-10-27 20:10:11,928 - api - INFO - Database tables created/verified successfully
+2025-10-27 20:10:14,045 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:10:14,045 - api - INFO - API started successfully
+2025-10-27 20:16:55,275 - api - INFO - Created pipeline job: 13a33b91-d998-4794-a456-ea7e3b99dff7
+2025-10-27 20:16:57,242 - api - INFO - Celery task dispatched: 13a33b91-d998-4794-a456-ea7e3b99dff7
+2025-10-27 20:18:32,904 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:18:32,908 - api - INFO - API shutdown
+2025-10-27 20:34:24,026 - api - INFO - Database tables created/verified successfully
+2025-10-27 20:34:25,382 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:34:25,383 - api - INFO - API started successfully
+2025-10-27 20:35:32,369 - api - INFO - Created pipeline job: e7061c34-7203-4ceb-95c0-cd6109b09bc4
+2025-10-27 20:35:34,145 - api - INFO - Celery task dispatched: e7061c34-7203-4ceb-95c0-cd6109b09bc4
+2025-10-27 20:35:44,488 - api - INFO - Created pipeline job: 88019505-6e84-4853-a60c-e98d9051e475
+2025-10-27 20:35:44,498 - api - INFO - Celery task dispatched: 88019505-6e84-4853-a60c-e98d9051e475
+2025-10-27 20:36:58,328 - api - INFO - Created pipeline job: 82b13426-d838-416c-8763-e0bf927bcb71
+2025-10-27 20:36:58,334 - api - INFO - Celery task dispatched: 82b13426-d838-416c-8763-e0bf927bcb71
+2025-10-27 20:37:07,434 - api - INFO - Created pipeline job: 36f0b32d-cae8-4e2c-bd9d-2c5b3d642fca
+2025-10-27 20:37:07,443 - api - INFO - Celery task dispatched: 36f0b32d-cae8-4e2c-bd9d-2c5b3d642fca
+2025-10-27 20:47:05,545 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:47:05,545 - api - INFO - API shutdown
+2025-10-27 20:48:09,611 - api - INFO - Database tables created/verified successfully
+2025-10-27 20:48:11,232 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 20:48:11,233 - api - INFO - API started successfully
+2025-10-27 20:49:02,529 - api - INFO - Created pipeline job: 3f98f778-b60f-4bd0-a2aa-1a939cbb491a
+2025-10-27 20:49:04,711 - api - INFO - Celery task dispatched: 3f98f778-b60f-4bd0-a2aa-1a939cbb491a
+2025-10-27 20:49:04,741 - api - INFO - Created pipeline job: ca50192c-8b4e-48c8-b519-a34913451e64
+2025-10-27 20:49:04,745 - api - INFO - Celery task dispatched: ca50192c-8b4e-48c8-b519-a34913451e64
+2025-10-27 20:49:20,112 - api - INFO - Created pipeline job: a8376556-b074-4bb2-a2d0-6434bb4d67c5
+2025-10-27 20:49:20,124 - api - INFO - Celery task dispatched: a8376556-b074-4bb2-a2d0-6434bb4d67c5
+2025-10-27 21:47:38,789 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:47:38,798 - api - INFO - API shutdown
+2025-10-27 21:48:11,347 - api - INFO - Database tables created/verified successfully
+2025-10-27 21:48:13,664 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:48:13,665 - api - INFO - API started successfully
+2025-10-27 21:49:10,940 - api - INFO - Created pipeline job: 50d8468f-d393-497c-bcc2-bd59be23baa9
+2025-10-27 21:49:13,619 - api - INFO - Celery task dispatched: 50d8468f-d393-497c-bcc2-bd59be23baa9
+2025-10-27 21:55:01,194 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:01,196 - api - INFO - API shutdown
+2025-10-27 21:55:08,085 - api - INFO - Database tables created/verified successfully
+2025-10-27 21:55:11,425 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:11,426 - api - INFO - API started successfully
+2025-10-27 21:55:11,468 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:11,474 - api - INFO - API shutdown
+2025-10-27 21:55:18,211 - api - INFO - Database tables created/verified successfully
+2025-10-27 21:55:19,980 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:19,981 - api - INFO - API started successfully
+2025-10-27 21:55:27,477 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:27,492 - api - INFO - API shutdown
+2025-10-27 21:55:32,465 - api - INFO - Database tables created/verified successfully
+2025-10-27 21:55:34,111 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:34,111 - api - INFO - API started successfully
+2025-10-27 21:55:45,580 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:45,586 - api - INFO - API shutdown
+2025-10-27 21:55:50,141 - api - INFO - Database tables created/verified successfully
+2025-10-27 21:55:52,493 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:52,493 - api - INFO - API started successfully
+2025-10-27 21:55:52,537 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:55:52,538 - api - INFO - API shutdown
+2025-10-27 21:56:22,034 - api - INFO - Database tables created/verified successfully
+2025-10-27 21:56:25,318 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 21:56:25,360 - api - INFO - API started successfully
+2025-10-27 21:58:35,332 - api - INFO - Created pipeline job: dc6ecd31-c906-43d7-9666-76f4bd14455e
+2025-10-27 21:58:36,387 - api - INFO - Celery task dispatched: dc6ecd31-c906-43d7-9666-76f4bd14455e
+2025-10-27 22:08:16,532 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 22:08:16,596 - api - INFO - API shutdown
+2025-10-27 22:08:24,679 - api - INFO - Database tables created/verified successfully
+2025-10-27 22:08:26,635 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 22:08:26,635 - api - INFO - API started successfully
+2025-10-28 02:24:35,731 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:24:35,752 - api - INFO - API shutdown
+2025-10-28 02:24:55,301 - api - INFO - Database tables created/verified successfully
+2025-10-28 02:24:58,095 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:24:58,097 - api - INFO - API started successfully
+2025-10-28 02:31:21,844 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:31:21,845 - api - INFO - API shutdown
+2025-10-28 02:31:48,726 - api - INFO - Database tables created/verified successfully
+2025-10-28 02:31:50,948 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:31:50,953 - api - INFO - API started successfully
+2025-10-28 02:33:53,222 - api - INFO - Created pipeline job: d7b060a6-d411-4686-826b-02c4027374c2
+2025-10-28 02:33:55,608 - api - INFO - Celery task dispatched: d7b060a6-d411-4686-826b-02c4027374c2
+2025-10-28 02:34:13,360 - api - INFO - Created pipeline job: f448809e-d439-4b94-a577-26abff88320e
+2025-10-28 02:34:13,370 - api - INFO - Celery task dispatched: f448809e-d439-4b94-a577-26abff88320e
+2025-10-28 02:45:40,451 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:45:40,458 - api - INFO - API shutdown
+2025-10-28 02:46:18,335 - api - INFO - Database tables created/verified successfully
+2025-10-28 02:46:19,967 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:46:19,968 - api - INFO - API started successfully
+2025-10-28 02:46:58,546 - api - INFO - Created pipeline job: 5cd78b3c-83b5-4a14-9f9f-b4ca917330c9
+2025-10-28 02:47:01,027 - api - INFO - Celery task dispatched: 5cd78b3c-83b5-4a14-9f9f-b4ca917330c9
+2025-10-28 02:47:08,719 - api - INFO - Created pipeline job: 2bc65b5c-0433-4115-9820-af23c398da31
+2025-10-28 02:47:08,729 - api - INFO - Celery task dispatched: 2bc65b5c-0433-4115-9820-af23c398da31
+2025-10-28 02:50:01,653 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:50:01,656 - api - INFO - API shutdown
+2025-10-28 02:50:26,199 - api - INFO - Database tables created/verified successfully
+2025-10-28 02:50:27,638 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 02:50:27,638 - api - INFO - API started successfully
+2025-10-28 02:51:51,407 - api - INFO - Created pipeline job: 8a2b08ed-3830-4d51-aacb-d80b6934bacf
+2025-10-28 02:51:53,114 - api - INFO - Celery task dispatched: 8a2b08ed-3830-4d51-aacb-d80b6934bacf
+2025-10-28 02:53:59,842 - api - INFO - Created pipeline job: 2b14dcdc-d471-4de7-a013-33ee32641fd0
+2025-10-28 02:53:59,864 - api - INFO - Celery task dispatched: 2b14dcdc-d471-4de7-a013-33ee32641fd0
+2025-10-28 03:31:53,211 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 03:31:53,232 - api - INFO - API shutdown
+2025-10-28 18:14:57,399 - api - INFO - Database tables created/verified successfully
+2025-10-28 18:15:00,278 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:15:00,280 - api - INFO - API started successfully
+2025-10-28 18:27:49,499 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:27:49,501 - api - INFO - API shutdown
+2025-10-28 18:28:04,516 - api - INFO - Database tables created/verified successfully
+2025-10-28 18:28:06,376 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:28:06,377 - api - INFO - API started successfully
+2025-10-28 18:31:09,243 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:31:09,246 - api - INFO - API shutdown
+2025-10-28 18:34:47,306 - api - INFO - Database tables created/verified successfully
+2025-10-28 18:36:31,118 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:36:31,120 - api - INFO - API started successfully
+2025-10-28 18:36:31,163 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:36:31,163 - api - INFO - API shutdown
+2025-10-28 18:36:49,397 - api - INFO - Database tables created/verified successfully
+2025-10-28 18:36:50,618 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:36:50,620 - api - INFO - API started successfully
+2025-10-28 18:39:57,002 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:39:57,004 - api - INFO - API shutdown
+2025-10-28 18:41:31,833 - api - INFO - Database tables created/verified successfully
+2025-10-28 18:41:33,508 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 18:41:33,508 - api - INFO - API started successfully
+2025-10-28 18:52:46,563 - api - INFO - Created pipeline job: 40023eb7-f0bc-4670-a2ba-3fc6533b0530
+2025-10-28 18:52:47,776 - api - INFO - Celery task dispatched: 40023eb7-f0bc-4670-a2ba-3fc6533b0530
+2025-10-28 20:08:49,217 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 20:08:49,217 - api - INFO - API shutdown
+2025-10-28 20:09:49,410 - api - INFO - Database tables created/verified successfully
+2025-10-28 20:09:50,327 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 20:09:50,328 - api - INFO - API started successfully
+2025-10-28 21:30:21,661 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-28 21:30:21,686 - api - INFO - API shutdown
+2025-10-29 01:28:12,806 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:28:14,573 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:28:14,575 - api - INFO - API started successfully
+2025-10-29 01:30:29,364 - api - INFO - Created pipeline job: ff222290-805a-4698-88f3-158de9f6776d
+2025-10-29 01:30:30,671 - api - INFO - Celery task dispatched: ff222290-805a-4698-88f3-158de9f6776d
+2025-10-29 01:36:12,389 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:36:12,390 - api - INFO - API shutdown
+2025-10-29 01:36:19,835 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:36:21,384 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:36:21,384 - api - INFO - API started successfully
+2025-10-29 01:36:35,891 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:36:35,908 - api - INFO - API shutdown
+2025-10-29 01:36:43,475 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:36:45,889 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:36:45,891 - api - INFO - API started successfully
+2025-10-29 01:36:46,174 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:36:46,193 - api - INFO - API shutdown
+2025-10-29 01:36:51,306 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:36:52,572 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:36:52,572 - api - INFO - API started successfully
+2025-10-29 01:36:57,667 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:36:57,669 - api - INFO - API shutdown
+2025-10-29 01:42:37,357 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:42:39,153 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:42:39,153 - api - INFO - API started successfully
+2025-10-29 01:46:23,230 - api - INFO - Created pipeline job: 8e4a2263-ef10-4088-95ac-b77aa1e497e1
+2025-10-29 01:46:25,898 - api - INFO - Celery task dispatched: 8e4a2263-ef10-4088-95ac-b77aa1e497e1
+2025-10-29 01:47:59,630 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:47:59,635 - api - INFO - API shutdown
+2025-10-29 01:48:06,994 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:48:09,633 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:48:09,635 - api - INFO - API started successfully
+2025-10-29 01:48:12,996 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:48:12,998 - api - INFO - API shutdown
+2025-10-29 01:48:45,358 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:48:46,498 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:48:46,499 - api - INFO - API started successfully
+2025-10-29 01:50:18,795 - api - INFO - Created pipeline job: cba80a7d-e35f-4ae2-b625-73b9bc44d263
+2025-10-29 01:50:20,100 - api - INFO - Celery task dispatched: cba80a7d-e35f-4ae2-b625-73b9bc44d263
+2025-10-29 01:52:22,132 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:52:22,135 - api - INFO - API shutdown
+2025-10-29 01:52:31,597 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:52:33,276 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:52:33,276 - api - INFO - API started successfully
+2025-10-29 01:52:36,683 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:52:36,685 - api - INFO - API shutdown
+2025-10-29 01:52:56,068 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:52:57,810 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:52:57,811 - api - INFO - API started successfully
+2025-10-29 01:53:44,221 - api - INFO - Created pipeline job: e70253da-0192-4115-b87b-65fc6864825b
+2025-10-29 01:53:46,895 - api - INFO - Celery task dispatched: e70253da-0192-4115-b87b-65fc6864825b
+2025-10-29 01:55:22,642 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:55:22,679 - api - INFO - API shutdown
+2025-10-29 01:55:29,882 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:55:31,433 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:55:31,434 - api - INFO - API started successfully
+2025-10-29 01:55:32,789 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:55:32,792 - api - INFO - API shutdown
+2025-10-29 01:56:20,460 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:56:21,934 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:56:21,934 - api - INFO - API started successfully
+2025-10-29 01:57:12,407 - api - INFO - Created pipeline job: e08080b2-2490-464b-a476-4a4687580a19
+2025-10-29 01:57:13,504 - api - INFO - Celery task dispatched: e08080b2-2490-464b-a476-4a4687580a19
+2025-10-29 01:59:36,859 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:59:36,886 - api - INFO - API shutdown
+2025-10-29 01:59:44,761 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:59:47,593 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:59:47,594 - api - INFO - API started successfully
+2025-10-29 01:59:49,788 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:59:49,795 - api - INFO - API shutdown
+2025-10-29 01:59:57,584 - api - INFO - Database tables created/verified successfully
+2025-10-29 01:59:59,327 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:59:59,327 - api - INFO - API started successfully
+2025-10-29 01:59:59,362 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 01:59:59,379 - api - INFO - API shutdown
+2025-10-29 02:00:05,117 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:00:07,167 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:00:07,167 - api - INFO - API started successfully
+2025-10-29 02:00:07,209 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:00:07,233 - api - INFO - API shutdown
+2025-10-29 02:00:19,740 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:00:21,675 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:00:21,675 - api - INFO - API started successfully
+2025-10-29 02:00:32,368 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:00:32,390 - api - INFO - API shutdown
+2025-10-29 02:00:38,826 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:00:41,757 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:00:41,758 - api - INFO - API started successfully
+2025-10-29 02:00:43,691 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:00:43,695 - api - INFO - API shutdown
+2025-10-29 02:01:11,196 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:01:14,368 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:01:14,369 - api - INFO - API started successfully
+2025-10-29 02:02:02,669 - api - INFO - Created pipeline job: b0d9f843-6f1b-48b7-8969-ce798481446d
+2025-10-29 02:02:04,706 - api - INFO - Celery task dispatched: b0d9f843-6f1b-48b7-8969-ce798481446d
+2025-10-29 02:05:48,035 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:05:48,046 - api - INFO - API shutdown
+2025-10-29 02:06:00,396 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:06:04,061 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:06:04,062 - api - INFO - API started successfully
+2025-10-29 02:06:04,150 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:06:04,191 - api - INFO - API shutdown
+2025-10-29 02:06:13,353 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:06:15,194 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:06:15,195 - api - INFO - API started successfully
+2025-10-29 02:06:15,234 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:06:15,236 - api - INFO - API shutdown
+2025-10-29 02:06:37,538 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:06:38,672 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:06:38,672 - api - INFO - API started successfully
+2025-10-29 02:07:44,139 - api - INFO - Created pipeline job: 8a6693d9-9ac9-486f-95c4-d5754a9c0ffc
+2025-10-29 02:07:46,174 - api - INFO - Celery task dispatched: 8a6693d9-9ac9-486f-95c4-d5754a9c0ffc
+2025-10-29 02:08:19,392 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:08:19,396 - api - INFO - API shutdown
+2025-10-29 02:10:38,692 - api - INFO - Database tables created/verified successfully
+2025-10-29 02:10:39,909 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:10:39,910 - api - INFO - API started successfully
+2025-10-29 02:12:15,076 - api - INFO - Created pipeline job: 2842749d-a2f7-49b1-8d5a-3d32b536a25c
+2025-10-29 02:12:17,074 - api - INFO - Celery task dispatched: 2842749d-a2f7-49b1-8d5a-3d32b536a25c
+2025-10-29 02:47:07,906 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 02:47:07,908 - api - INFO - API shutdown
+2025-10-29 17:35:10,606 - api - INFO - Database tables created/verified successfully
+2025-10-29 17:36:35,026 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-29 17:36:35,026 - api - INFO - API started successfully
+2025-10-30 06:21:54,530 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-30 06:21:54,538 - api - INFO - API shutdown
+2025-10-30 06:27:17,523 - api - INFO - Database tables created/verified successfully
+2025-10-30 06:27:19,048 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-30 06:27:19,049 - api - INFO - API started successfully
+2025-10-30 06:38:11,776 - api - INFO - Created pipeline job: 1ce08996-f0ae-4662-82e2-940633fb2839
+2025-10-30 06:38:19,425 - api - INFO - Celery task dispatched: 1ce08996-f0ae-4662-82e2-940633fb2839
+2025-10-30 18:28:08,585 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-30 18:28:08,593 - api - INFO - API shutdown

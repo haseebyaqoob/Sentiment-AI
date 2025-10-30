@@ -1,0 +1,254 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: sentiment_postgres
+    environment:
+      POSTGRES_USER: sentiment_user
+      POSTGRES_PASSWORD: sentiment_pass
+      POSTGRES_DB: sentiment_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init_db.sql:/docker-entrypoint-initdb.d/init.sql
+    ports:
+      - "5432:5432"
+    networks:
+      - sentiment_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sentiment_user"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis for Task Queue
+  redis:
+    image: redis:7-alpine
+    container_name: sentiment_redis
+    command: redis-server --appendonly yes
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+    networks:
+      - sentiment_network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+
+  # FastAPI Backend
+  api:
+    build:
+      context: ./4_Src_Code
+      dockerfile: Dockerfile.api
+    container_name: sentiment_api
+    environment:
+      - DATABASE_URL=postgresql://sentiment_user:sentiment_pass@postgres:5432/sentiment_db
+      - REDIS_URL=redis://redis:6379
+      - SECRET_KEY=${SECRET_KEY:-your-secret-key-change-in-production}
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    volumes:
+      - ./4_Src_Code:/app
+      - ./2_Data:/data
+      - ./7_Results:/results
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - sentiment_network
+    command: uvicorn api:app --host 0.0.0.0 --port 8000 --reload
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Celery Worker for Async Tasks
+  worker:
+    build:
+      context: ./4_Src_Code
+      dockerfile: Dockerfile.api
+    container_name: sentiment_worker
+    environment:
+      - DATABASE_URL=postgresql://sentiment_user:sentiment_pass@postgres:5432/sentiment_db
+      - REDIS_URL=redis://redis:6379
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    volumes:
+      - ./4_Src_Code:/app
+      - ./2_Data:/data
+      - ./7_Results:/results
+    depends_on:
+      - postgres
+      - redis
+      - api
+    networks:
+      - sentiment_network
+    command: celery -A tasks worker --loglevel=info --concurrency=4
+
+  # Streamlit Dashboard
+  dashboard:
+    build:
+      context: ./9_Deployment
+      dockerfile: Dockerfile.dashboard
+    container_name: sentiment_dashboard
+    environment:
+      - API_BASE_URL=http://api:8000
+    volumes:
+      - ./9_Deployment:/app
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    networks:
+      - sentiment_network
+    command: streamlit run app.py --server.port=8501 --server.address=0.0.0.0
+
+  # Apache Airflow
+  airflow-init:
+    image: apache/airflow:2.7.3-python3.11
+    container_name: sentiment_airflow_init
+    environment:
+      - AIRFLOW__CORE__SQL_ALCHEMY_CONN=postgresql://sentiment_user:sentiment_pass@postgres:5432/airflow_db
+      - AIRFLOW__CORE__EXECUTOR=LocalExecutor
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+    volumes:
+      - ./5_Pipeline:/opt/airflow/dags
+      - ./4_Src_Code:/opt/airflow/plugins
+      - airflow_logs:/opt/airflow/logs
+    networks:
+      - sentiment_network
+    command: >
+      bash -c "airflow db init &&
+               airflow users create --username admin --password admin --firstname Admin --lastname User --role Admin --email admin@example.com"
+
+  airflow-webserver:
+    image: apache/airflow:2.7.3-python3.11
+    container_name: sentiment_airflow_webserver
+    environment:
+      - AIRFLOW__CORE__SQL_ALCHEMY_CONN=postgresql://sentiment_user:sentiment_pass@postgres:5432/airflow_db
+      - AIRFLOW__CORE__EXECUTOR=LocalExecutor
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+      - AIRFLOW__WEBSERVER__SECRET_KEY=${SECRET_KEY:-your-secret-key}
+    volumes:
+      - ./5_Pipeline:/opt/airflow/dags
+      - ./4_Src_Code:/opt/airflow/plugins
+      - airflow_logs:/opt/airflow/logs
+      - ./2_Data:/opt/airflow/data
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+      - airflow-init
+    networks:
+      - sentiment_network
+    command: airflow webserver
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  airflow-scheduler:
+    image: apache/airflow:2.7.3-python3.11
+    container_name: sentiment_airflow_scheduler
+    environment:
+      - AIRFLOW__CORE__SQL_ALCHEMY_CONN=postgresql://sentiment_user:sentiment_pass@postgres:5432/airflow_db
+      - AIRFLOW__CORE__EXECUTOR=LocalExecutor
+      - AIRFLOW__CORE__LOAD_EXAMPLES=False
+    volumes:
+      - ./5_Pipeline:/opt/airflow/dags
+      - ./4_Src_Code:/opt/airflow/plugins
+      - airflow_logs:/opt/airflow/logs
+      - ./2_Data:/opt/airflow/data
+    depends_on:
+      - postgres
+      - airflow-init
+    networks:
+      - sentiment_network
+    command: airflow scheduler
+
+  # Prometheus for Monitoring
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: sentiment_prometheus
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml
+      - prometheus_data:/prometheus
+    ports:
+      - "9090:9090"
+    networks:
+      - sentiment_network
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+
+  # Grafana for Visualization
+  grafana:
+    image: grafana/grafana:latest
+    container_name: sentiment_grafana
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+      - GF_USERS_ALLOW_SIGN_UP=false
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./monitoring/grafana/dashboards:/etc/grafana/provisioning/dashboards
+      - ./monitoring/grafana/datasources:/etc/grafana/provisioning/datasources
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+    networks:
+      - sentiment_network
+
+  # Nginx Reverse Proxy
+  nginx:
+    image: nginx:alpine
+    container_name: sentiment_nginx
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/ssl:/etc/nginx/ssl:ro
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - api
+      - dashboard
+      - airflow-webserver
+    networks:
+      - sentiment_network
+
+  # MongoDB for Logs (Optional)
+  mongodb:
+    image: mongo:7
+    container_name: sentiment_mongodb
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: admin
+    volumes:
+      - mongodb_data:/data/db
+    ports:
+      - "27017:27017"
+    networks:
+      - sentiment_network
+
+volumes:
+  postgres_data:
+  redis_data:
+  airflow_logs:
+  prometheus_data:
+  grafana_data:
+  mongodb_data:
+
+networks:
+  sentiment_network:
+    driver: bridge

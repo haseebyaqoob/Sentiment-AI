@@ -1,0 +1,41 @@
+# Dockerfile.api
+# Docker image for FastAPI backend
+
+FROM python:3.11-slim
+
+# Set working directory
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    gcc \
+    g++ \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy requirements
+COPY requirements.txt .
+
+# Install Python dependencies
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Download spaCy model
+RUN python -m spacy download en_core_web_sm
+
+# Copy application code
+COPY 4_Src_Code/ ./4_Src_Code/
+COPY 2_Data/ ./2_Data/
+COPY 7_Results/ ./7_Results/
+
+# Set Python path
+ENV PYTHONPATH=/app/4_Src_Code:$PYTHONPATH
+
+# Expose port
+EXPOSE 8000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
+    CMD curl -f http://localhost:8000/health || exit 1
+
+# Run FastAPI with uvicorn
+CMD ["uvicorn", "4_Src_Code.api:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]

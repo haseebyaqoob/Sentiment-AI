@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agentic Sentiment Intelligence - Autonomous multi-agent AI system for sentiment analysis">
+    <title>Agentic Sentiment Intelligence System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .cta-section {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+            border-radius: 20px;
+            margin: 50px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .cta-section h2 {
+            font-size: 2.5rem;
+            color: #667eea;
+            margin-bottom: 30px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+
+        .btn-secondary:hover {
+            background: #667eea;
+            color: white;
+        }
+
+        .tech-stack {
+            text-align: center;
+            padding: 40px 20px;
+            color: white;
+        }
+
+        .tech-stack h3 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .tech-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .badge {
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            opacity: 0.9;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 8px 16px;
+            background: #90EE90;
+            color: #006400;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.5rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .button-group {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="status">🟢 SYSTEM ONLINE</div>
+            <h1>🤖 Agentic Sentiment Intelligence</h1>
+            <p>Autonomous Multi-Agent AI System for Real-Time Sentiment Analysis</p>
+        </header>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🧠</div>
+                <h3>Autonomous AI Agents</h3>
+                <p>5 specialized agents working collaboratively with LangChain orchestration. Each agent makes intelligent decisions based on data quality and context.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🔍</div>
+                <h3>RAG Integration</h3>
+                <p>Retrieval-Augmented Generation with FAISS vector store for context-aware insights. Semantic search powered by Sentence Transformers.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Real-Time Analysis</h3>
+                <p>Live sentiment analysis with WebSocket updates. Monitor pipeline progress in real-time through interactive dashboard.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Smart Decisions</h3>
+                <p>LLM-powered autonomous decision-making. Agents assess quality, choose optimal strategies, and recover from errors intelligently.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Advanced NLP</h3>
+                <p>Topic modeling with NMF/LDA, sentiment analysis with VADER and transformers. Extract meaningful patterns from text data.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Production Ready</h3>
+                <p>Docker deployment, PostgreSQL database, Celery workers, and Prometheus monitoring. Enterprise-grade architecture.</p>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h2>Get Started Now</h2>
+            <p style="margin-bottom: 30px; font-size: 1.1rem;">Access powerful sentiment analysis tools</p>
+            
+            <div class="button-group">
+                <a href="http://localhost:8501" class="btn btn-primary">
+                    📊 Open Dashboard
+                </a>
+                <a href="http://localhost:8000/api/docs" class="btn btn-secondary">
+                    📚 API Documentation
+                </a>
+                <a href="http://localhost:8080" class="btn btn-secondary">
+                    🔄 Airflow Console
+                </a>
+            </div>
+        </div>
+
+        <div class="tech-stack">
+            <h3>Powered By</h3>
+            <div class="tech-badges">
+                <span class="badge">🔗 LangChain</span>
+                <span class="badge">⚡ FastAPI</span>
+                <span class="badge">🐘 PostgreSQL</span>
+                <span class="badge">📦 Redis</span>
+                <span class="badge">🌊 Streamlit</span>
+                <span class="badge">🔥 Celery</span>
+                <span class="badge">🤖 GPT-4</span>
+                <span class="badge">💎 Gemini</span>
+                <span class="badge">🔍 FAISS</span>
+                <span class="badge">📈 Prometheus</span>
+                <span class="badge">🐳 Docker</span>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>Agentic Sentiment Intelligence System v1.0</strong></p>
+            <p>Autonomous • Scalable • Production-Ready</p>
+            <p style="margin-top: 15px; opacity: 0.8;">
+                🏆 Built for Hackathon Excellence • 
+                <a href="https://github.com/yourusername/agentic-sentiment-intelligence" style="color: white;">GitHub</a>
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // Add smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Check service status
+        async function checkServices() {
+            const services = [
+                { name: 'API', url: 'http://localhost:8000/health' },
+                { name: 'Dashboard', url: 'http://localhost:8501' }
+            ];
+
+            for (const service of services) {
+                try {
+                    const response = await fetch(service.url);
+                    console.log(`${service.name}: ✓ Online`);
+                } catch (error) {
+                    console.log(`${service.name}: ✗ Offline`);
+                }
+            }
+        }
+
+        // Check on load
+        window.addEventListener('load', checkServices);
+    </script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+2025-10-26 13:26:36,707 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:26:36,708 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 13:27:55,689 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:27:55,692 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 13:30:00,226 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:30:00,227 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 13:31:39,511 - 4_Src_Code.api - INFO - Starting pipeline for 1 URLs
+2025-10-26 13:34:14,307 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:34:14,318 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 13:34:21,466 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:34:21,466 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 13:38:29,524 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:38:29,546 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 13:38:37,617 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:38:37,619 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 13:40:22,518 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:40:22,522 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 13:41:12,394 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:41:12,394 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 13:43:06,719 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 13:43:06,723 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 13:43:06,767 - asyncio - ERROR - Task was destroyed but it is pending!
+task: <Task pending name='Task-36' coro=<BaseEventLoop.shutdown_asyncgens() running at D:\conda_envs\agentic_ai\lib\asyncio\base_events.py:535>>
+2025-10-26 22:35:37,571 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:35:37,572 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 22:45:03,632 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:45:03,632 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 22:45:10,606 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:45:10,607 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 22:45:18,182 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:45:18,190 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 22:45:27,876 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:45:27,877 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 22:54:30,920 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:54:30,922 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 22:54:39,307 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:54:39,308 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 22:55:53,422 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:55:53,425 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 22:56:54,229 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:56:54,234 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 22:57:47,050 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 22:57:47,052 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 23:05:00,905 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 23:05:00,905 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 23:26:41,735 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 23:26:41,744 - 4_Src_Code.api - INFO - API shutdown
+2025-10-26 23:26:49,925 - 4_Src_Code.api - INFO - Database tables created/verified successfully
+2025-10-26 23:26:51,885 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 23:26:51,885 - 4_Src_Code.api - INFO - API started successfully
+2025-10-26 23:26:56,096 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-26 23:26:56,098 - 4_Src_Code.api - INFO - API shutdown
+2025-10-27 09:42:28,523 - 4_Src_Code.api - INFO - Database tables created/verified successfully
+2025-10-27 09:42:30,179 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 09:42:30,180 - 4_Src_Code.api - INFO - API started successfully
+2025-10-27 09:44:29,809 - 4_Src_Code.api - INFO - Created pipeline job: 16b9f2b1-2947-4be2-8daa-10816432b2df
+2025-10-27 09:44:29,823 - 4_Src_Code.api - WARNING - Celery not available: No module named 'tasks'
+2025-10-27 09:49:46,259 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 09:49:46,263 - 4_Src_Code.api - INFO - API shutdown
+2025-10-27 09:49:53,690 - 4_Src_Code.api - INFO - Database tables created/verified successfully
+2025-10-27 09:49:56,134 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 09:49:56,134 - 4_Src_Code.api - INFO - API started successfully
+2025-10-27 10:08:37,398 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:08:37,413 - 4_Src_Code.api - INFO - API shutdown
+2025-10-27 10:08:43,333 - 4_Src_Code.api - INFO - Database tables created/verified successfully
+2025-10-27 10:08:44,960 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:08:44,960 - 4_Src_Code.api - INFO - API started successfully
+2025-10-27 10:09:01,899 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:09:01,900 - 4_Src_Code.api - INFO - API shutdown
+2025-10-27 10:12:12,201 - 4_Src_Code.api - INFO - Database tables created/verified successfully
+2025-10-27 10:12:13,213 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:12:13,214 - 4_Src_Code.api - INFO - API started successfully
+2025-10-27 10:12:33,209 - 4_Src_Code.api - INFO - Database tables created/verified successfully
+2025-10-27 10:12:34,703 - databases - INFO - Connected to database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:12:34,703 - 4_Src_Code.api - INFO - API started successfully
+2025-10-27 10:13:13,204 - 4_Src_Code.api - INFO - Created pipeline job: 0002c499-4da8-44eb-bffb-56ae7158dcaf
+2025-10-27 10:13:13,211 - 4_Src_Code.api - WARNING - Celery not available: No module named 'tasks'
+2025-10-27 10:16:22,817 - databases - INFO - Disconnected from database postgresql://sentiment_user:********@localhost:5432/sentiment_db
+2025-10-27 10:16:22,817 - 4_Src_Code.api - INFO - API shutdown
